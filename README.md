@@ -15,7 +15,7 @@ O visual foi inspirado no universo de Fred e George Weasley, de Harry Potter, ut
 
 ## Conteúdo do site
 
-- Apresentação pessoal
+- Apresentar pessoal
 - Informações sobre minha formação
 - Áreas de estudo
 - Projetos fictícios
