@@ -6,7 +6,7 @@ Este projeto é um portfólio pessoal desenvolvido com HTML5 e CSS3, como ativid
 
 O site apresenta informações sobre minha formação, áreas de estudo e alguns projetos fictícios desenvolvidos para praticar os conhecimentos adquiridos.
 
-O visual foi inspirado no universo de Fred e George Weasley, de Harry Potter, utilizando tons de vinho, dourado e creme.
+O visual foi inspirado no universo de Fred e George Weasley, de Harry Potter, utilizando tonalidades de vinho, dourado e creme.
 
 ## Tecnologias utilizadas
 
